@@ -1,0 +1,6 @@
+/test
+.env
+myenv
+/data
+.zed
+__pycache__
