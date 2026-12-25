@@ -4,3 +4,4 @@ myenv
 /data
 .zed
 __pycache__
+.venv
