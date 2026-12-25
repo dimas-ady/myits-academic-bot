@@ -9,8 +9,7 @@ from bot import Bot
 from database import Database
 
 def main():
-    args = sys.argv
-    if(args[1] == "--reset"):
+    if "--reset" in sys.argv[1:]:
         reset()
     make_data()
 
